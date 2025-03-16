@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I´m Matheus Zacanini</h1>
 <h3 align="center">I am currently a software developer in Brazil</h3>
 
-- 🌱 I'm currently learning **ReactJs, React Native, TypeScript, vite**
+- 🌱 I'm currently learning **Java Script , React and NodeJs**
 
 - 📫 How to reach me **zacanini2@gmail.com**
 
