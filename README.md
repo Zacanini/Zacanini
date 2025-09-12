@@ -14,23 +14,6 @@
 
 ---
 
-## � Sobre mim
-
-```javascript
-const matheus = {
-  nome: "Matheus Zacanini",
-  localização: "Brasil 🇧🇷",
-  código: ["JavaScript", "Java", "C#", "Python", "HTML5", "CSS3"],
-  frameworks: ["React", "Next.js", "Node.js", "TailwindCSS"],
-  bancosDados: ["PostgreSQL", "MySQL", "SQLite3"],
-  ferramentas: ["Git", "Linux", "VS Code", "Vite", "Nuvem", "Supabase", "AWS", "Vercel", "IA"],
-  focoAtual: "Desenvolvimento Full Stack e APIs REST",
-  objetivos2025: ["Aprimorar skills em React", "Dominar Node.js", "Contribuir para projetos open source", "Aprofundar em IA generativa"]
-  stackPrincipal: ["React", "Node.js", "Next.js", "PostgreSQL", "TailwindCSS", "API REST", "IA"]
-  ia: ["ChatGPT", "GitHub Copilot", "Anthropic Claude", "Gemini"]
-};
-```
-
 ## 🌱 Atualmente estudando
 - **JavaScript ES6+** - Aprofundando conceitos avançados
 - **React.js** - Criando interfaces modernas e responsivas  
